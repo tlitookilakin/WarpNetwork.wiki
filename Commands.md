@@ -1,0 +1,2 @@
+# Console Commands
+This mod adds one "master" command with several subcommands. The master command is `warpnet`, and subcommands can be used like so:`warpnet <command>`. typing `warpnet help` or `warpnet` with no subcommands will show a list of available subcommands, with a short description of what they do. You can also type `warpnet help <subcommandname>` to see how each command can be used. Because this mod contains built-in command documentation, commands will not be listed here.
