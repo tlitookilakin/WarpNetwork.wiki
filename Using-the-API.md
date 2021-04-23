@@ -12,7 +12,7 @@ While there are only two functions for dealing with custom destinations, they ar
 ## Utility functions
 The API also provides several utility functions:
 
-* `CanWarpTo` returns a boolean indicating whether or not the local player can warp to the destination of the given ID
+* `CanWarpTo` returns a boolean indicating whether or not the local player can warp to the destination of the given ID, or `false` if a destination with that ID does not exist.
 * `DestinationExists` returns a boolean indicating whether or not a destination with that ID exists
 * `DestinationIsCustomHandler` returns a boolean indicating whether or not the destination with that ID is a custom destination
 * `WarpTo` will attempt to use the warp network to teleport the local player to the destination of the given ID, returning `true` when successful and otherwise `false`.
