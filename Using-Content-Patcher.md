@@ -29,7 +29,7 @@ This mod currently provides a single token (`MenuEnabled`) which can be used to 
 
 ```
 "When": {
-	"tlitookilakin.warpnet/MenuEnabled": "true"
+	"tlitookilakin.warpnetwork/MenuEnabled": "true"
 }
 ```
 
