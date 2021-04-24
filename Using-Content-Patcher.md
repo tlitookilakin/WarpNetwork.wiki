@@ -12,9 +12,9 @@ Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destin
 * `overridemapproperty`: Whether or not this destination should respect the `WarpNetworkEntry` map property or not. (optional, default false.)
 * `alwayshide`: Whether or not this destination should always be hidden from the warp menu.
 
-Additionally, Warp Network provides a utility command that will create a valid JSON destination entry for your current position and location and copies it to your clipboard. It can be used by entering `warpnet json` into the SMAPI console.
-
 While this can be used to alter warp destinations from the base game, it is recommended to instead use the provided map/tile properties for these.
+
+Additionally, Warp Network provides a utility command that will create a valid JSON destination entry for your current position and location and copies it to your clipboard. It can be used by entering `warpnet json` into the SMAPI console.
 
 ## Warp Items
 Similarly, warp items (totems) can be added or modified by targeting `Data/WarpNetwork/Items`. The key/name is the # id of the item you want to register as a totem, in text form. If using a JSON Assets item, you will want to use the `spacechase0.JsonAssets/ObjectId` token for this. Each totem entry also has the following properties:
