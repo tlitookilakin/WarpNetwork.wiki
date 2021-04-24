@@ -10,7 +10,7 @@ Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destin
 * `enabled`: Whether the destination is enabled or not. Typically, whether or not it shows up in the menu when the network is accessed. (optional, default is false)
 * `label`: The user-friendly name for the destination. Should be localized.
 * `overridemapproperty`: Whether or not this destination should respect the `WarpNetworkEntry` map property or not. (optional, default false.)
-* `alwayshide`: Whether or not this destination should always be hidden from the warp menu.
+* `alwayshide`: Whether or not this destination should always be hidden from the warp menu. (optional, default false.)
 
 While this can be used to alter warp destinations from the base game, it is recommended to instead use the provided map/tile properties for these.
 
