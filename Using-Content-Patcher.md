@@ -16,8 +16,9 @@ While this can be used to alter warp destinations from the base game, it is reco
 ## Warp Items
 Similarly, warp items (totems) can be added or modified by targeting `Data/WarpNetwork/Items`. The key/name is the # id of the item you want to register as a totem, in text form. If using a JSON Assets item, you will want to use the `spacechase0.JsonAssets/ObjectId` token for this. Each totem entry also has the following properties:
 
-* `destination`: The id of the destination you want this totem to warp to.
-* `ignoredisabled`: Whether this item should always warp the player, or only warp the player when the corresponding destination is enabled. (optional, default false.)
+* `destination`: The id of the destination you want this totem to warp to, or `_all` if you would like to show the warp menu instead.
+* `ignoredisabled`: Whether this item should always warp the player, or only warp the player when the corresponding destination is enabled. (optional, default `false`.)
+* `consume`: Whether or not the item should be consumed on use. (Optional, default `true`.)
 * `color`: The color of the screen flash when warping. (optional, default `"#ffffff"`). Any of these formats are valid:
 	* A six or eight digit hexadecimal number prefixed with `#`. (`#rrggbb`/`#rrggbbaa`).
 	* Three or four decimal (regular) numbers separated by commas. (`r,g,b`/`r,g,b,a`). (ignores whitespace)
