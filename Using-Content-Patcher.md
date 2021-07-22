@@ -2,7 +2,7 @@
 This mod is designed with Content Patcher in mind. You can use Content Patcher to add new totems and destinations to the warp network. You can find an example mod [here](#https://www.nexusmods.com/stardewvalley/mods/8567?tab=files). This mod also currently provides a single token. 
 
 ## Warp Destinations
-Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destinations`. The key/name defines the 'id' of the destination, which is used to uniquely identify a specific destination. IDs prefixed with underscores (`_`) are reserved for internal use, and should not be used. Each destination also has the following properties:
+Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destinations`. The key/name defines the 'id' of the destination, which is used to uniquely identify a specific destination. IDs prefixed with underscores (`_`) are reserved for internal use, and should not be used. IDs must not contain spaces. Each destination also has the following properties:
 
 * `location`: This is the id of an existing in-game location that this destination represents.
 * `x`: The horizontal position to warp to, in tile coordinates. Must be greater than or equal to 0. (optional, default 0.)
