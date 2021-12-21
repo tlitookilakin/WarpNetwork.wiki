@@ -2,7 +2,7 @@
 This mod is designed with Content Patcher in mind. You can use Content Patcher to add new totems and destinations to the warp network. You can find an example mod [here](#https://www.nexusmods.com/stardewvalley/mods/8567?tab=files). This mod also currently provides a single token. 
 
 ## Warp Destinations
-Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destinations`. The key/name defines the 'id' of the destination, which is used to uniquely identify a specific destination. IDs prefixed with underscores (`_`) are reserved for internal use, and should not be used. IDs must not contain spaces. Each destination also has the following properties:
+Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destinations`. The key/name defines the 'id' of the destination, which is used to uniquely identify a specific destination. IDs prefixed with underscores (`_`) are reserved for internal use, and should not be used. IDs must not contain spaces or other whitespace characters. Each destination also has the following properties:
 
 * `location`: This is the id of an existing in-game location that this destination represents.
 * `x`: The horizontal position to warp to, in tile coordinates. Must be greater than or equal to 0. (optional, default 0.)
@@ -11,13 +11,14 @@ Warp destinations can be added or modified by targeting `Data/WarpNetwork/Destin
 * `label`: The user-friendly name for the destination. Should be localized.
 * `overridemapproperty`: Whether or not this destination should respect the `WarpNetworkEntry` map property or not. (optional, default false.)
 * `alwayshide`: Whether or not this destination should always be hidden from the warp menu. (optional, default false.)
+* `icon`: The path where the icon for the destination can be found, relative to `Data/WarpNetwork/Icons/`.
 
 While this can be used to alter warp destinations from the base game, it is recommended to instead use the provided map/tile properties for these.
 
 Additionally, Warp Network provides a utility command that will create a valid JSON destination entry for your current position and location and copy it to your clipboard. It can be used by entering `warpnet json` into the SMAPI console.
 
 ## Warp Items
-Similarly, warp items (totems) can be added or modified by targeting `Data/WarpNetwork/Items`. The key/name is the # id of the item you want to register as a totem, in text form. If using a JSON Assets item, you will want to use the `spacechase0.JsonAssets/ObjectId` token for this. Each totem entry also has the following properties:
+Similarly, warp items (totems) can be added or modified by targeting `Data/WarpNetwork/Items`. The key/name is the # id of the item you want to register as a totem, in text form, or the DGA ID if you are using Dynamic Game Assets. (ex: `author.mymodid/My Custom Item`) If using a JSON Assets item, you will want to use the `spacechase0.JsonAssets/ObjectId` token for this. Each totem entry also has the following properties:
 
 * `destination`: The id of the destination you want this totem to warp to, or `_all` if you would like to show the warp menu instead.
 * `ignoredisabled`: Whether this item should always warp the player, or only warp the player when the corresponding destination is enabled. (optional, default `false`.)
