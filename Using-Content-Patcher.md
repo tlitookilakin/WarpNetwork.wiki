@@ -18,7 +18,7 @@ While this can be used to alter warp destinations from the base game, it is reco
 Additionally, Warp Network provides a utility command that will create a valid JSON destination entry for your current position and location and copy it to your clipboard. It can be used by entering `warpnet json` into the SMAPI console.
 
 ## Warp Items
-Similarly, warp items (totems) can be added or modified by targeting `Data/WarpNetwork/Items`. The key/name is the # id of the item you want to register as a totem, in text form, or the DGA ID if you are using Dynamic Game Assets. (ex: `author.mymodid/My Custom Item`) If using a JSON Assets item, you will want to use the `spacechase0.JsonAssets/ObjectId` token for this. Each totem entry also has the following properties:
+Similarly, warp items (totems) can be added or modified by targeting `Data/WarpNetwork/WarpItems`. The key/name is the # id of the item you want to register as a totem, in text form, or the DGA ID if you are using Dynamic Game Assets. (ex: `author.mymodid/My Custom Item`) If using a JSON Assets item, you will want to use the `spacechase0.JsonAssets/ObjectId` token for this. Each totem entry also has the following properties:
 
 * `destination`: The id of the destination you want this totem to warp to, or `_all` if you would like to show the warp menu instead.
 * `ignoredisabled`: Whether this item should always warp the player, or only warp the player when the corresponding destination is enabled. (optional, default `false`.)
