@@ -1,7 +1,7 @@
 # Using the API
 This mod provides its own API through SMAPI for other c# mods. It provides hooks for adding new destinations, adding custom handlers, and a few miscellaneous utilities. If you don't know how to load an API, I recommend reading [the wiki page](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Integrations#Using_an_API) first, as this page is a reference and not a guide.
 
-The full list of functions can easily be found by looking at the [API interface](https://github.com/tlitookilakin/WarpNetwork/blob/master/WarpNetwork/Api/IWarpNetAPI.cs). The names should be fairly self-explanatory.
+The full list of functions can easily be found by looking at the [API interface](https://github.com/tlitookilakin/WarpNetwork/tree/master/WarpNetwork/api/IWarpNetAPI.cs). The names should be fairly self-explanatory.
 
 ## Destinations & Items
 The recommended method for adding or altering destinations is via Content Patcher or an equivalent `IAssetEditor`.
